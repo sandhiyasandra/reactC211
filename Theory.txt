@@ -1,0 +1,11 @@
+Aug 1
+
+Installation
+
+Node js download
+vscode open
+terminal-> change to cmd
+
+How to create react app??
+
+npx create-react-app appname
